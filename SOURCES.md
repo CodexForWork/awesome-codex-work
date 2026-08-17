@@ -48,6 +48,7 @@ When a source is volatile, include a retrieval date or `last_checked` value in `
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | GitHub MCP server listing | Official GitHub repository |
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Browser automation MCP listing | Official Microsoft repository |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools MCP listing | Official Chrome DevTools repository |
+| [Agent QA repository](https://github.com/vostride/agent-qa) and [docs](https://vostride.com/docs/agent-qa) | Agent QA license, CLI/MCP entry point, runtime requirements, and QA workflow boundaries | Project-owned sources; recheck releases and provider requirements |
 | [upstash/context7](https://github.com/upstash/context7) | Current-docs MCP listing | Official Upstash repository |
 
 ## Claim Boundaries

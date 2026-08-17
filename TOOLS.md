@@ -54,6 +54,7 @@ These entries help make Codex output easier to verify. They are not substitutes 
 |---|---|---|
 | [CHECKLISTS.md](CHECKLISTS.md) | Human review, source traceability, MCP privacy, and approval checks | Adapt to your team's risk and policy context |
 | [github/github-mcp-server](https://github.com/github/github-mcp-server) | Keep code and issue work connected to source records | Confirm permissions before write-capable use |
+| [Agent QA](https://github.com/vostride/agent-qa) | Define and run agent-driven browser or mobile QA flows and retain reviewable evidence | Review test definitions, provider access, run evidence, failures, and application side effects |
 | [upstash/context7](https://github.com/upstash/context7) | Pull current docs into agent workflows | Recheck important facts against the source doc |
 
 ## Developer And Agent Frameworks
