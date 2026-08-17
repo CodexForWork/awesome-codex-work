@@ -331,6 +331,21 @@ items:
     submitter_affiliation: Maintained by CodexWork from public official source.
     status: sourced
     last_checked: "2026-07-07"
+  - id: agent-qa
+    type: mcp_server
+    name: Agent QA
+    url: https://github.com/vostride/agent-qa
+    source_url: https://github.com/vostride/agent-qa
+    category: review and source trace
+    audience: Developers and teams reviewing agent-produced software changes
+    work_problem: Exercise browser or device workflows and retain evidence before accepting a change.
+    codex_relationship: Independent MCP server and CLI usable in Codex-adjacent QA workflows.
+    output: Test definitions and provider-backed run evidence for configured browser or device workflows.
+    review_boundary: Human checks test definitions, provider permissions and costs, run evidence, failures, and application side effects.
+    limits: Source-available under FSL-1.1-ALv2; Node.js 24+ is required, external provider costs may apply, and client/provider coverage must be verified for the target setup.
+    submitter_affiliation: Submitted on behalf of the Agent QA project.
+    status: sourced
+    last_checked: "2026-08-17"
   - id: workspace-agents-announcement
     type: official_resource
     name: Workspace agents in ChatGPT
